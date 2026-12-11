@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 140" role="img" aria-label="Bizim manav">
+  <title>Bizim manav — Eindhoven</title>
+  <style>
+    @font-face{font-family:"Big Shoulders Stencil";src:url("../fonts/BigShouldersStencil-normal-latin-ext.woff2") format("woff2"),url("../fonts/BigShouldersStencil-normal-latin.woff2") format("woff2");font-weight:100 900}
+    @font-face{font-family:"Bricolage Grotesque";src:url("../fonts/BricolageGrotesque-normal-latin.woff2") format("woff2");font-weight:200 800;font-stretch:75% 100%}
+    .s{font-family:"Big Shoulders Stencil",Impact,sans-serif;font-weight:800;letter-spacing:0}
+    .w{font-family:"Bricolage Grotesque",Arial,sans-serif;font-weight:800;font-stretch:75%;letter-spacing:-.02em}
+  </style>
+  <!-- kist-etiket: rechthoek met handgreep-uitsparing -->
+  <path d="M8 22h344v104H8z" fill="none" stroke="#2A1A24" stroke-width="3"/>
+  <rect x="150" y="14" width="60" height="16" rx="8" fill="#F1E7D0" stroke="#2A1A24" stroke-width="3"/>
+  <!-- BİZİM in stencil, punten van de İ = granaatappelpitten -->
+  <g class="s" font-size="28" text-anchor="middle" fill="#1D6B3A">
+    <text x="146" y="64">B</text><text x="163" y="64">&#305;</text><text x="180" y="64">Z</text><text x="197" y="64">&#305;</text><text x="214" y="64">M</text>
+  </g>
+  <path d="M163 34.5c2.5 0 4 2.3 4 4.4 0 2.3-1.8 3.8-4 3.8s-4-1.5-4-3.8c0-2.1 1.5-4.4 4-4.4z" fill="#B3122E"/>
+  <path d="M197 34.5c2.5 0 4 2.3 4 4.4 0 2.3-1.8 3.8-4 3.8s-4-1.5-4-3.8c0-2.1 1.5-4.4 4-4.4z" fill="#B3122E"/>
+  <text class="w" x="180" y="112" font-size="60" text-anchor="middle" fill="#2A1A24">manav</text>
+  <!-- latten van de kist -->
+  <path d="M24 120h312" stroke="#1D6B3A" stroke-width="3" stroke-dasharray="44 8"/>
+</svg>

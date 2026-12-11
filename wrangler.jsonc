@@ -1,0 +1,11 @@
+{
+  // Bizim manav Eindhoven: статичный сайт на Cloudflare Workers (только assets)
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bizim-manav-eindhoven",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
